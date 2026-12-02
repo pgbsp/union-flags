@@ -79,39 +79,6 @@ const flags = [
     context: "",
     interpretation: ""
 },
-{
-    id: 8,
-    title: "Flag 8",
-    year: "",
-    designer: "",
-    status: "",
-    image: "flags/08.jpg",
-    description: "",
-    context: "",
-    interpretation: ""
-},
-{
-    id: 9,
-    title: "Flag 9",
-    year: "",
-    designer: "",
-    status: "",
-    image: "flags/09.jpg",
-    description: "",
-    context: "",
-    interpretation: ""
-},
-{
-    id: 10,
-    title: "Flag 10",
-    year: "",
-    designer: "",
-    status: "",
-    image: "flags/10.jpg",
-    description: "",
-    context: "",
-    interpretation: ""
-}
 ];
 
 let current = 0;
