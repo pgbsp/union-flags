@@ -2,38 +2,34 @@ const flags = [
 {
     id: 1,
     title: "34-Star United States Flag",
-    year: "1861",
+    year: "1861-1863",
     designer: "United States Government",
     status: "National Flag",
     image: "flags/01-34-star.jpg",
     description:
-        "The 34-star United States flag was the national flag in use when the American Civil War began.",
+        "The 34-star United States flag was the US National flag from the July of 1861 through June of 1863. This flag went into effect when Kansas was admitted to the Union.",
     context:
-        "Kansas entered the Union in January 1861, adding the thirty-fourth star. Despite secession, the federal government did not remove stars representing the seceded states.",
-    interpretation:
-        "The continued inclusion of all states reflected the Union's position that the United States remained indivisible and that secession was not legally recognized."
+        "Although Kansas entered the Union as the 34th state in January 1861, the 34th star flag did not go into effect until July 4, 1861. Congress had passed a law stating that any updates to a flag would only take effect on the following July 4th.",
 },
 {
     id: 2,
-    title: "Flag 2",
-    year: "",
-    designer: "",
-    status: "",
+    title: "35-Star United States Flag",
+    year: "1863-1865",
+    designer: "United States Government",
+    status: "National Flag",
     image: "flags/02.jpg",
-    description: "",
-    context: "",
-    interpretation: ""
+    description: "The 35-star United States flag was the US National Flag from July 1863 through July 1865. This flag went into effect after West Virginia was admitted to the Union.",
+    context: "Because of its mountainous terrain, West Virginians, in general, owned few slaves and did not participate in the plantation economy that dominated the South.  After Virginia seceeded from the United States, the northwestern counties eventually seceeded from the State of Virginia. Abraham Lincoln signed their statehood bill on New Year's Eve of 1862, and they formally joined the Union on June 20, 1863.",
 },
 {
     id: 3,
-    title: "Flag 3",
-    year: "",
-    designer: "",
-    status: "",
+    title: "35-Star United States Flag",
+    year: "1865-1867",
+    designer: "United States Government",
+    status: "National Flag",
     image: "flags/03.jpg",
-    description: "",
-    context: "",
-    interpretation: ""
+    description: "The 36-star United States flag was the US National Flag from July 1865 through July 1867. This flag went into effect after Nevada was admitted to the Union.",
+    context: "Although Nevada was admitted to the Union ion October of 1864, the flag was not updated until the following July 4th. Thus, this flag was never flown in a Civil War battle; hostilties ended in April of 1865. It still can be counted as a Civil War flag because the US government did not declare the rebellion fully ended until August of 1866.",
 },
 {
     id: 4,
